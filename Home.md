@@ -1,1 +1,1 @@
-Welcome to the learning_path wiki!
+wiki for my random learning notes!
