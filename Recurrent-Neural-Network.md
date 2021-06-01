@@ -3,6 +3,8 @@ Most LSTM/RNN diagrams just show the hidden cells but never the units of those c
 
 ![](https://github.com/AnnaDai1001/learning_path/blob/master/RNN_hidden_units.jpg)
 
+A very comprehensive introduction to LSTM here: https://www.kaggle.com/thebrownviking20/intro-to-recurrent-neural-networks-lstm-gru
+![](https://miro.medium.com/max/4800/0*LyfY3Mow9eCYlj7o.)
 
 
 
